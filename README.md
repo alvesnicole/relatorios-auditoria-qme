@@ -55,7 +55,7 @@ Na pasta do repositório, o script lê os três CSVs e gera, na pasta `resultado
 
 - **OBI:** Olimpíada Brasileira de Informática, modalidade Iniciação. <https://olimpiada.ic.unicamp.br/>
 - **QConcursos:** questões de concursos da área de Computação. <https://www.qconcursos.com/>
-- **WAPLA:** itens gerados por inteligência artificial e rejeitados por especialistas, disponibilizados pela competição do IV Workshop de Aplicações Práticas de Learning Analytics em Instituições de Ensino no Brasil (WAPLA), evento satélite do CBIE 2026.
+- **WAPLA:** itens gerados por inteligência artificial e rejeitados por especialistas, disponibilizados pela Competição 2 do IV Workshop de Aplicações Práticas de Learning Analytics em Instituições de Ensino no Brasil (WAPLA), evento satélite do CBIE 2026. <https://www.kaggle.com/competitions/qualidade-de-questoes-geradas-com-ia-generativa>
 
 As questões pertencem às respectivas fontes. Os laudos reproduzem trechos delas apenas para documentar a auditoria. O banco de questões da OBI, organizado por Nicole Alves Rodrigues e Mateus Brunozi Silva, está em <https://github.com/MateusBrunozi/obi-iniciacao-questoes>.
 
