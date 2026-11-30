@@ -60,10 +60,13 @@ def _filtrar_violacoes_confirmadas(analise, flags_por_diretriz: dict[str, str]):
     """Mantém somente violações cuja flag correspondente foi confirmada como True."""
     if analise is None:
         return []
+    # Normaliza as chaves para maiúsculas: sem isso, códigos com letra (G28a a G28f)
+    # não eram encontrados após o .upper() e as violações da G28 eram descartadas (v1.0).
+    flags = {codigo.upper(): flag for codigo, flag in flags_por_diretriz.items()}
     return [
         violacao
         for violacao in analise.violacoes
-        if getattr(analise, flags_por_diretriz.get(violacao.diretriz.upper(), ""), False) is True
+        if getattr(analise, flags.get(violacao.diretriz.strip().upper(), ""), False) is True
     ]
 
 
