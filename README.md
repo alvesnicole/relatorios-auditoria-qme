@@ -59,6 +59,11 @@ Na pasta do repositório, o script lê os três CSVs e gera, na pasta `resultado
 
 As questões pertencem às respectivas fontes. Os laudos reproduzem trechos delas apenas para documentar a auditoria. O banco de questões da OBI, organizado por Nicole Alves Rodrigues e Mateus Brunozi Silva, está em <https://github.com/MateusBrunozi/obi-iniciacao-questoes>.
 
+## Versões
+
+- **v1.0:** versão usada nas execuções do TCC. As colunas `g28a` a `g28f` dos CSVs estão zeradas porque o filtro de consolidação descartava as violações da G28.
+- **v1.1:** corrige esse filtro. Os laudos, os CSVs e as análises deste repositório correspondem à v1.0.
+  
 ## Licença
 
 O código da pasta `pipeline/` e o script `analise.py` estão sob a licença MIT (arquivo `LICENSE`). As questões reproduzidas nos laudos pertencem às respectivas fontes e não são cobertas por essa licença.
