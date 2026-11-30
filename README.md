@@ -71,3 +71,5 @@ O código da pasta `pipeline/` e o script `analise.py` estão sob a licença MIT
 ## Como citar
 
 RODRIGUES, Nicole Alves. *Proposta e Avaliação de Agentes de LLM Independentes para a Detecção de Falhas de Redação em Questões de Múltipla Escolha*. 2026. Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computação) – Instituto Federal Goiano, Campus Iporá, Iporá, 2026.
+
+Código, laudos e análises: RODRIGUES, Nicole Alves. *Auditoria de questões de múltipla escolha com agentes de LLM: código, laudos e análises*. Zenodo, 2026. DOI: [10.5281/zenodo.24669106](https://doi.org/10.5281/zenodo.24669106).
